@@ -1,0 +1,137 @@
+[
+  {
+    "content": "如何重置用户密码？",
+    "metadata": {
+      "category": "account",
+      "source": "faq",
+      "tags": ["password", "security", "account"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "系统登录失败的可能原因和解决方法",
+    "metadata": {
+      "category": "login",
+      "source": "faq",
+      "tags": ["login", "error", "troubleshooting"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "查看账户余额和历史交易记录的方法",
+    "metadata": {
+      "category": "account",
+      "source": "faq",
+      "tags": ["balance", "transaction", "account"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "忘记密码时的账号找回流程",
+    "metadata": {
+      "category": "account",
+      "source": "faq",
+      "tags": ["password", "recovery", "account"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "联系客服的多种方式和工作时间",
+    "metadata": {
+      "category": "support",
+      "source": "faq",
+      "tags": ["support", "contact", "help"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "系统完整使用教程和操作指南",
+    "metadata": {
+      "category": "tutorial",
+      "source": "docs",
+      "tags": ["tutorial", "guide", "documentation"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "常见问题解答和故障排除",
+    "metadata": {
+      "category": "faq",
+      "source": "docs",
+      "tags": ["faq", "troubleshooting", "help"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "产品主要功能和使用场景介绍",
+    "metadata": {
+      "category": "feature",
+      "source": "docs",
+      "tags": ["feature", "introduction", "product"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "不同套餐的价格对比和购买方式",
+    "metadata": {
+      "category": "pricing",
+      "source": "docs",
+      "tags": ["pricing", "plan", "purchase"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "技术支持联系方式和响应时间承诺",
+    "metadata": {
+      "category": "support",
+      "source": "contact",
+      "tags": ["support", "contact", "technical"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "数据备份和恢复的最佳实践",
+    "metadata": {
+      "category": "security",
+      "source": "docs",
+      "tags": ["backup", "security", "data"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "系统性能优化建议和配置调整",
+    "metadata": {
+      "category": "performance",
+      "source": "docs",
+      "tags": ["performance", "optimization", "configuration"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "API接口文档和使用示例",
+    "metadata": {
+      "category": "api",
+      "source": "docs",
+      "tags": ["api", "integration", "developer"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "移动端应用下载和安装指南",
+    "metadata": {
+      "category": "mobile",
+      "source": "docs",
+      "tags": ["mobile", "app", "installation"],
+      "language": "zh"
+    }
+  },
+  {
+    "content": "隐私政策和用户协议的主要内容",
+    "metadata": {
+      "category": "legal",
+      "source": "docs",
+      "tags": ["privacy", "terms", "legal"],
+      "language": "zh"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "errors": [
+    "导入失败 main: No module named 'fastapi'",
+    "导入失败 config.settings: No module named 'pydantic'",
+    "导入失败 api.routers.search: No module named 'fastapi'",
+    "导入失败 api.routers.nlp: No module named 'fastapi'"
+  ],
+  "warnings": [
+    "导入警告 core.interfaces: name 'Optional' is not defined",
+    "导入警告 core.services: name 'Optional' is not defined",
+    "导入警告 plugins.retrievers.mock_retriever: name 'Optional' is not defined",
+    "导入警告 plugins.rankers.mock_ranker: name 'Optional' is not defined",
+    "导入警告 plugins.extractors.mock_extractor: name 'Optional' is not defined",
+    "README.md 缺少章节: 特性",
+    "README.md 缺少章节: 快速开始",
+    "README.md 缺少章节: 架构设计",
+    "README.md 缺少章节: 贡献指南"
+  ],
+  "total_errors": 4,
+  "total_warnings": 9,
+  "passed": false
+}
